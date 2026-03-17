@@ -618,6 +618,7 @@ async def get_html_file_content_by_id(id: str, user=Depends(get_verified_user)):
             detail=ERROR_MESSAGES.NOT_FOUND,
         )
 
+<<<<<<< Updated upstream
     file_user = Users.get_user_by_id(file.user_id)
     if not file_user.role == "admin":
         raise HTTPException(
@@ -625,6 +626,8 @@ async def get_html_file_content_by_id(id: str, user=Depends(get_verified_user)):
             detail=ERROR_MESSAGES.NOT_FOUND,
         )
 
+=======
+>>>>>>> Stashed changes
     if (
         file.user_id == user.id
         or user.role == "admin"
